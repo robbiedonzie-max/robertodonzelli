@@ -3,6 +3,24 @@
     {
       "photos": [
         {
+          "light": "/places/photos/colmar-place-rapp-giorno.png",
+          "dark": "/places/photos/colmar-place-rapp-notte.png"
+        }
+      ],
+      "lat": 48.0768545,
+      "lng": 7.3540069,
+      "people": [
+        "Roberto",
+        "Barbara",
+        "Giulia",
+        "Rebecca"
+      ],
+      "where": "Mercatino di Natale, Place Rapp, Colmar, Francia",
+      "date": "27 novembre 2026"
+    },
+    {
+      "photos": [
+        {
           "light": "/places/photos/basilea-marktplatz-giorno.png",
           "dark": "/places/photos/basilea-marktplatz-notte.png"
         }
