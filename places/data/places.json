@@ -3,6 +3,22 @@
     {
       "photos": [
         {
+          "light": "/places/photos/piazza-duomo-milano-giorno.png",
+          "dark": "/places/photos/piazza-duomo-milano-notte.png"
+        }
+      ],
+      "lat": 45.465,
+      "lng": 9.1899,
+      "people": [
+        "Roberto",
+        "Rebecca"
+      ],
+      "where": "Galleria Vittorio Emanuele II, Piazza del Duomo, Milano, Italia",
+      "date": "7 dicembre 2026"
+    },
+    {
+      "photos": [
+        {
           "light": "/places/photos/colmar-place-rapp-giorno.png",
           "dark": "/places/photos/colmar-place-rapp-notte.png"
         }
