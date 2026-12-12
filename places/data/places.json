@@ -3,6 +3,24 @@
     {
       "photos": [
         {
+          "light": "/places/photos/lucerna-kapellbruecke-giorno.png",
+          "dark": "/places/photos/lucerna-kapellbruecke-notte.png"
+        }
+      ],
+      "where": "Kapellbrücke, Lucerna, Svizzera",
+      "lat": 47.0516,
+      "lng": 8.3076,
+      "people": [
+        "Roberto",
+        "Barbara",
+        "Giulia",
+        "Rebecca"
+      ],
+      "date": "29 novembre 2026"
+    },
+    {
+      "photos": [
+        {
           "light": "/places/photos/piazza-duomo-milano-giorno.png",
           "dark": "/places/photos/piazza-duomo-milano-notte.png"
         }
