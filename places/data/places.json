@@ -3,6 +3,21 @@
     {
       "photos": [
         {
+          "light": "/places/photos/piazza-san-carlo-torino-giorno.png",
+          "dark": "/places/photos/piazza-san-carlo-torino-notte.png"
+        }
+      ],
+      "lat": 45.0679167,
+      "lng": 7.6827197,
+      "people": [
+        "Roberto"
+      ],
+      "where": "Piazza San Carlo, Torino, Italia",
+      "date": "22 dicembre 2026"
+    },
+    {
+      "photos": [
+        {
           "light": "/places/photos/lucerna-kapellbruecke-giorno.png",
           "dark": "/places/photos/lucerna-kapellbruecke-notte.png"
         }
