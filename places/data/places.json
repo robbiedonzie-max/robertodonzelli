@@ -3,6 +3,22 @@
     {
       "photos": [
         {
+          "light": "/places/photos/madonna-di-campiglio-5-laghi-giorno.png",
+          "dark": "/places/photos/madonna-di-campiglio-5-laghi-notte.png"
+        }
+      ],
+      "where": "5 Laghi, Madonna di Campiglio, Italia",
+      "lat": 46.225962,
+      "lng": 10.801074,
+      "people": [
+        "Roberto",
+        "Rebecca"
+      ],
+      "date": "28 dicembre 2026"
+    },
+    {
+      "photos": [
+        {
           "light": "/places/photos/piazza-san-carlo-torino-giorno.png",
           "dark": "/places/photos/piazza-san-carlo-torino-notte.png"
         }
