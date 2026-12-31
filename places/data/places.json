@@ -3,6 +3,22 @@
     {
       "photos": [
         {
+          "light": "/places/photos/zur-post-egna-giorno.png",
+          "dark": "/places/photos/zur-post-egna-notte.png"
+        }
+      ],
+      "lat": 46.3130229,
+      "lng": 11.2729762,
+      "people": [
+        "Roberto",
+        "Barbara"
+      ],
+      "where": "Enotheque Zur Post, Egna, Italia",
+      "date": "31 dicembre 2026"
+    },
+    {
+      "photos": [
+        {
           "light": "/places/photos/madonna-di-campiglio-5-laghi-giorno.png",
           "dark": "/places/photos/madonna-di-campiglio-5-laghi-notte.png"
         }
